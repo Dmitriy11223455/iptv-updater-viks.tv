@@ -1,11 +1,14 @@
 #EXTM3U
 
 #EXTINF:-1, РОССИЯ 1
-https://workers.dev?stream=https%3A%2F%2Fs.ontivi.net%2FqBMN6678z8145c3tBGZUdQ%2F544%2F1797698525%2Findex.m3u8
+https://workers.dev?stream=https%3A%2F%2Fs.ontivi.net%2FjkiZsJoY-3XfQivZV7wvjA%2F544%2F1797716737%2Findex.m3u8
+
+#EXTINF:-1, РЕН ТВ
+https://workers.dev?stream=https%3A%2F%2Fs.viks.tv%2F1AQaWjGw_5N5MT4_2YRDPQ%2F127%2F1797716751%2Findex.m3u8
 
 #EXTINF:-1, НТВ
-https://workers.dev?stream=https%3A%2F%2Fs.ontivi.net%2FK44cuHmQiJsKU9CoTxX_jA%2F537%2F1797698531%2Findex.m3u8
+https://workers.dev?stream=https%3A%2F%2Fs.ontivi.net%2F_Q52oO4DIy-xPpoekD_J4g%2F537%2F1797716752%2Findex.m3u8
 
 #EXTINF:-1, ПЕРВЫЙ КАНАЛ
-https://workers.dev?stream=https%3A%2F%2Fs.ontivi.net%2FHA4zIc5e1AeWK8Bq4xRK9Q%2F540%2F1797698538%2Findex.m3u8
+https://workers.dev?stream=https%3A%2F%2Fs.ontivi.net%2FwlkfIk3WaEtMvHxFSHM-Mg%2F540%2F1797716758%2Findex.m3u8
 
